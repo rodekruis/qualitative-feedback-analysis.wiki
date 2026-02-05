@@ -2,7 +2,8 @@ Welcome to the qualitative-feedback-analysis wiki!
 
 🎯 Project Overview  
 Project Name: Qualitative Feedback Analysis (QFA)  
-Objective:   
+Objective:  
+ 
 Current Phase: Discovery & Scoping  
 Timeline: 05/02/2026 - [Expected end date or milestone]
 
