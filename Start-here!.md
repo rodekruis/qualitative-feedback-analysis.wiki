@@ -6,6 +6,7 @@ Objective:
 Current Phase: Discovery & Scoping  
 Timeline: 05/02/2026 - [Expected end date or milestone]
 
+
 **Context**
 🔄 What We're Working On Right Now (Updated: [Date])  
 This Month's Focus:  
@@ -13,34 +14,38 @@ This Month's Focus:
 * [Secondary priority]  
 * [Any blockers or dependencies to be aware of]  
 
-What's In Progress:  
+**What's In Progress:  **
 * [Specific task/feature] - Owner: [Name] - Status: [%/stage]  
 * [Specific task/feature] - Owner: [Name] - Status: [%/stage]
 
-Recently Completed:  
+**Recently Completed:  **
 * ✅ [Thing completed last month]  
 * ✅ [Thing completed last month]
 
-👥 Key Contacts  
+
+**👥 Key Contacts  **
 Focal Point 510 NLRC - Lise Michiels lmichiels@redcross.nl  
 Focal Point Xomnia - Tim Paauw tim.paauw@xomnia.com  
 Current Team Members	[Name(s)]	[Consultancy]	[How to reach]
 
 Best way to reach the team: [e.g., Teams channel #ai-project, daily check at 10am CET]
 
-✅ Your First-Day Checklist
-Day 1 Tasks:
-	• Read this page (you're doing it! ✓)
-	• Introduce yourself to focal point 510 - lmichiels@redcross.nl
-	• Review current sprint/focus above
-	• Access check: Can you open: key repository and tool?
-Within First Week:
-	• Review [Technical Setup Guide - link below]
-	• Check in with focal point on roadmap
 
-🔐 Access & Tools
-You'll need access to:
-	1. [Github repo](https://github.com/rodekruis/qualitative-feedback-analysis/issues)
+**✅ Your First-Day Checklist**  
+Day 1 Tasks:  
+* Read this page (you're doing it! ✓)  
+* Introduce yourself to focal point 510 - lmichiels@redcross.nl  
+* Review current sprint/focus above  
+* Access check: Can you open: key repository and tool?  
+
+Within First Week:  
+* Review [Technical Setup Guide - link below]  
+* Check in with focal point on roadmap
+
+🔐 Access & Tools  
+You'll need access to:  
+       1. [Github repo](https://github.com/rodekruis/qualitative-feedback-analysis/issues)  
+       2. [Azure](insert link)
 
 If you can't access something: Contact Lise lmichiels@redcross.nl
 
