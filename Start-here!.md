@@ -1,13 +1,12 @@
 Welcome to the qualitative-feedback-analysis wiki!
 
-🎯 Project Overview  
+**🎯 Project Overview  **
 Project Name: Qualitative Feedback Analysis (QFA)  
 Objective:  
 Current Phase: Discovery & Scoping  
 Timeline: 05/02/2026 - [Expected end date or milestone]
 
-Context
-  
+**Context**
 🔄 What We're Working On Right Now (Updated: [Date])  
 This Month's Focus:  
 * [Primary deliverable or workstream]  
@@ -22,10 +21,9 @@ Recently Completed:
 * ✅ [Thing completed last month]  
 * ✅ [Thing completed last month]
 
-👥 Key Contacts
-Role	Name	Organization	Contact
-Focal Point 510 NLRC - Lise Michiels lmichiels@redcross.nl
-Focal Point Xomnia - Tim Paauw tim.paauw@xomnia.com
+👥 Key Contacts  
+Focal Point 510 NLRC - Lise Michiels lmichiels@redcross.nl  
+Focal Point Xomnia - Tim Paauw tim.paauw@xomnia.com  
 Current Team Members	[Name(s)]	[Consultancy]	[How to reach]
 
 Best way to reach the team: [e.g., Teams channel #ai-project, daily check at 10am CET]
