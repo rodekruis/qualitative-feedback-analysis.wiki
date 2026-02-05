@@ -3,17 +3,16 @@ Welcome to the qualitative-feedback-analysis wiki!
 🎯 Project Overview  
 Project Name: Qualitative Feedback Analysis (QFA)  
 Objective:  
- 
 Current Phase: Discovery & Scoping  
 Timeline: 05/02/2026 - [Expected end date or milestone]
 
 Context
   
-🔄 What We're Working On Right Now (Updated: [Date])
-This Month's Focus:
-	• [Primary deliverable or workstream]
-	• [Secondary priority]
-	• [Any blockers or dependencies to be aware of]
+🔄 What We're Working On Right Now (Updated: [Date])  
+This Month's Focus:  
+* [Primary deliverable or workstream]  
+* [Secondary priority]  
+* [Any blockers or dependencies to be aware of]
 What's In Progress:
 	• [Specific task/feature] - Owner: [Name] - Status: [%/stage]
 	• [Specific task/feature] - Owner: [Name] - Status: [%/stage]
