@@ -16,6 +16,22 @@ Community Engagement & Accountability (CEA) is essential to help the Red Cross R
 
 **We are happy to get you to contribute to one of our product within the CEA thematic area by improving our tool aourn Qualitative Feedback Analysis (QFA). Here's more details about it:**  
   
+**Solution requirements**  
+* Python  
+* FastAPI  
+* Azure  
+* Ambition is to serve multiple instances, kinda inherent to a microservice  
+* Reasonable LLM costs (lets say maximum 0,10 euro per insight, but debatable)  
+* Secure by design  
+* Well documented  
+* Should be usable via Espo first  
+* Input should be large volumes of unstructured feedback text  
+* Output should be piece of text AND/OR a list of topics/labels with messages so that you can map it later  
+* In between can happen different things like topic modelling, classification, data engineering etc.  
+*  No or very limited UI since we can not maintain that. We will not build a UI ourselves but rather work on existing UI solutions (EspoCRM for example)  
+* **Architecture as simple as possible**   
+  
+
 🔄 What We're Working On Right Now (Updated: [Date])  
 This Month's Focus:  
 * [Primary deliverable or workstream]  
@@ -36,7 +52,6 @@ Focal Point 510 NLRC - Lise Michiels lmichiels@redcross.nl
 Focal Point Xomnia - Tim Paauw tim.paauw@xomnia.com  
 Current Team Members	[Name(s)]	[Consultancy]	[How to reach]
 
-Best way to reach the team: [e.g., Teams channel #ai-project, daily check at 10am CET]
 
 
 **✅ Your First-Day Checklist**  
@@ -65,7 +80,7 @@ Essential Reading:
 
 Reference Materials:  
 * 🗂️ Decisions Log - TBC  
-* 💬 Weekly Status Updates - TBC  
+* 💬 Repository on [EspoCRM template creation](https://github.com/rodekruis/espocrm-template-feedback-management) (for a basic guide about EspoCRM, please refer to link later on this page) 
 
 Humanitarian Org Context:  
 * 🌍 [Netherlands Red Cross](https://www.rodekruis.nl/)  
@@ -98,5 +113,7 @@ Documentation expectations:
 3. [Example: "Review last month's completed work and ask questions about it"]
 
 
-🎉 Welcome to the team! When in doubt, ask. We're building this together.
+🎉 Welcome to the team! When in doubt, ask. We're building this together.  
+
+This page is always growing and adapting, if you have some feedback don't hesitate to reach out! 
 
