@@ -1,6 +1,6 @@
 Welcome to the qualitative-feedback-analysis wiki!
 
-**🎯 Project Overview  **
+**🎯 Project Overview  **  
 Project Name: Qualitative Feedback Analysis (QFA)  
 Objective:  
 Current Phase: Discovery & Scoping  
