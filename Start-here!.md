@@ -42,7 +42,7 @@ Within First Week:
 * Review [Technical Setup Guide - link below]  
 * Check in with focal point on roadmap
 
-🔐 Access & Tools  
+**🔐 Access & Tools**  
 You'll need access to:  
 1. [Github repo](https://github.com/rodekruis/qualitative-feedback-analysis/issues)  
 2. [Azure](insert link)
