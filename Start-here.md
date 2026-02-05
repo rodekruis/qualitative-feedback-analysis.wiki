@@ -2,12 +2,20 @@ Welcome to the qualitative-feedback-analysis wiki!
 
 **🎯 Project Overview**  
 Project Name: Qualitative Feedback Analysis (QFA)  
-Objective:  
+Objective: Improving the current tool used to analyse text heavy feedbacks and be able to identify trends or needs from communities  
 Current Phase: Discovery & Scoping  
-Timeline: 05/02/2026 - [Expected end date or milestone]
+Timeline: 05/02/2026 - 20/02/2026
 
 
 **Context**  
+  
+**510 is the data and digital team of the Netherlands Red Cross**, named after the total surface area of the earth (510 million square kilometres), supporting National Red Cross and Red Crescent Societies globally. Since 2016, we have been delivering digital products and data services guided by a vision of a world where humanitarians use digital solutions to provide timely, relevant, and accountable assistance to every person affected by crisis. To bring this vision to life, we help humanitarians transform how they operate by strengthening local capacity, delivering data services and digital products across four thematic areas: **Anticipatory Action, Cash & Voucher Assistance, Community Engagement & Accountability, and Emergency Support**.  
+
+_Community Engagement and Accountability_
+Community Engagement & Accountability (CEA) is essential to help the Red Cross Red Crescent Movement build the acceptance and trust needed to deliver lifesaving work. One of the most effective ways of building this trust is to ensure that people can always engage with National Red Cross and Red Crescent Societies, and to guarantee that National Societies will act based on their feedback and needs. Our goal is to work with National Societies on building trust, enhancing relevance and improving the quality of programmes by providing easy-to-use, safe and transparent digital tools for meaningful and scalable engagement with communities, alongside simple processes for creating actionable insights. We support this through products including the Digital Engagement Hub (DEH), Social Media Listening (SML), and the Helpful Information web-App (HIA), as well as our Digital CEA service.  
+
+**We are happy to get you to contribute to one of our product within the CEA thematic area by improving our tool aourn Qualitative Feedback Analysis (QFA). Here's more details about it:**  
+  
 🔄 What We're Working On Right Now (Updated: [Date])  
 This Month's Focus:  
 * [Primary deliverable or workstream]  
@@ -45,9 +53,8 @@ Within First Week:
 **🔐 Access & Tools**  
 You'll need access to:  
 1. [Github repo](https://github.com/rodekruis/qualitative-feedback-analysis/issues)  
-2. [Azure](insert link)
+2. Azure - request access through Lise lmichiels@redcross.nl
 
-If you can't access something: Contact Lise lmichiels@redcross.nl
 
 **📚 Where to Find More Information**  
 Essential Reading:  
@@ -61,8 +68,8 @@ Reference Materials:
 * 💬 Weekly Status Updates - TBC  
 
 Humanitarian Org Context:  
-* 🌍 Netherlands Red Cross - [https://www.rodekruis.nl/]  
-* 🌍 Internatinal Federation of the Red Cross Red Crescent Societies - [https://www.ifrc.org/ - "browse if helpful, not required reading"]
+* 🌍 [Netherlands Red Cross](https://www.rodekruis.nl/)  
+* 🌍 [International Federation of the Red Cross Red Crescent Societies](https://www.ifrc.org/) - "browse if helpful, not required reading"
 
 **🔄 How We Work**  
 Communication:  
@@ -80,8 +87,9 @@ Documentation expectations:
 * When you complete something, update the "Recently Completed" section above
 
 **💡 Good to Know**  
-* Data sensitivity: This project doesn't involve personal/sensitive data, but follow [link to data sharing agreement]  
-* Questions? No question is too small - ask in Teams or ping [Focal Point name]
+* Data sensitivity: This project involves manipulating sensitive data from real instances and feedback. We ask you to treat this with a high level of discretion and refer to the data sharing agreement (in construction) or the [policy from the International Federation of the Red Cross](https://www.ifrc.org/document/IFRC-Data-Protection-Policy).   
+* Some basic info about [EspoCRM](https://www.espocrm.com/video/general-overview/) and [Kobo Toolbox](https://support.kobotoolbox.org/quick_start.html) - two open source solutions often used within our digital solutions
+* Questions? No question is too small - ask Tim or Lise anytime
 
 **🔧 Quick Wins to Get Started**  
 [Focal points: Customize this section with 2-3 small, concrete tasks a new person can tackle in their first few days to get oriented]  
