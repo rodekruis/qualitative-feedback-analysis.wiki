@@ -12,13 +12,15 @@ Context
 This Month's Focus:  
 * [Primary deliverable or workstream]  
 * [Secondary priority]  
-* [Any blockers or dependencies to be aware of]
-What's In Progress:
-	• [Specific task/feature] - Owner: [Name] - Status: [%/stage]
-	• [Specific task/feature] - Owner: [Name] - Status: [%/stage]
-Recently Completed:
-	• ✅ [Thing completed last month]
-	• ✅ [Thing completed last month]
+* [Any blockers or dependencies to be aware of]  
+
+What's In Progress:  
+* [Specific task/feature] - Owner: [Name] - Status: [%/stage]  
+* [Specific task/feature] - Owner: [Name] - Status: [%/stage]
+
+Recently Completed:  
+* ✅ [Thing completed last month]  
+* ✅ [Thing completed last month]
 
 👥 Key Contacts
 Role	Name	Organization	Contact
