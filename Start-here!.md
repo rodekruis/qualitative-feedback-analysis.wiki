@@ -89,4 +89,5 @@ Documentation expectations:
 2. [Example: "Test the deployment process in the dev environment"]  
 3. [Example: "Review last month's completed work and ask questions about it"]
 
+
 🎉 Welcome to the team! When in doubt, ask. We're building this together.
