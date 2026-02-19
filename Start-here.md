@@ -16,21 +16,6 @@ Community Engagement & Accountability (CEA) is essential to help the Red Cross R
 
 **We are happy to get you to contribute to one of our product within the CEA thematic area by improving our tool aourn Qualitative Feedback Analysis (QFA). Here's more details about it:**  
   
-**Solution requirements**  
-* Python  
-* FastAPI  
-* Azure  
-* Ambition is to serve multiple instances, kinda inherent to a microservice  
-* Reasonable LLM costs (lets say maximum 0,10 euro per insight, but debatable)  
-* Secure by design  
-* Well documented  
-* Should be usable via Espo first  
-* Input should be large volumes of unstructured feedback text  
-* Output should be piece of text AND/OR a list of topics/labels with messages so that you can map it later  
-* In between can happen different things like topic modelling, classification, data engineering etc.  
-*  No or very limited UI since we can not maintain that. We will not build a UI ourselves but rather work on existing UI solutions (EspoCRM for example)  
-* **Architecture as simple as possible**   
-  
 
 🔄 What We're Working On Right Now (Updated: [Date])  
 This Month's Focus:  
@@ -68,14 +53,15 @@ Within First Week:
 **🔐 Access & Tools**  
 You'll need access to:  
 1. [Github repo](https://github.com/rodekruis/qualitative-feedback-analysis/issues)  
-2. Azure - request access through Lise lmichiels@redcross.nl
+2. [Dev instance on Azure](https://cea.feedbackmanagement.dev2.510.global/) - Username: [tpaauw@rodekruis.nl](mailto:tpaauw@rodekruis.nl)
+ - WW: [sent over to email]
 
 
 **📚 Where to Find More Information**  
 Essential Reading:  
 * ⛑️ Context about 510 - Please check the [website](https://510.global/) and get familiar with what 510 does as part of the Red Cross Red Crescent Movement  
-* 📋 Qualitative Feedback Analysis prject brief - [Link]  
-* 🛠️ Technical Setup Guide - Coming  
+* 📋 Qualitative Feedback Analysis background information - Please check this [Wikipage]  
+* 🛠️ Technical Setup Guide - Please check this [Wikipage]  
 * 📊 Current Work Dashboard/Board - TBC  
 
 Reference Materials:  
