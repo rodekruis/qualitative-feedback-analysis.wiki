@@ -16,6 +16,18 @@ Community Engagement & Accountability (CEA) is essential to help the Red Cross R
 
 **We are happy to get you to contribute to one of our product within the CEA thematic area by improving our tool aourn Qualitative Feedback Analysis (QFA). Here's more details about it:**  
   
+Technical requirements for the solution:
+_Language & Framework:_ Python, using FastAPI
+_Cloud Infrastructure:_ Designed for Azure deployment
+_LLM Cost Efficiency:_ Aim for max ~€0.10 per insight (flexible, but cost-aware)
+_Security:_ Secure by design (data protection, access control, logging)
+_Documentation:_ Well-documented API and deployment instructions
+_Integration First:_ Usable via EspoCRM as the primary frontend; no custom UI
+_Input:_ High-volume unstructured free-text feedback (e.g. CRM records, forms) with prompt
+_Output:_ Concise summary text And/Or: list of topics/labels with linked message IDs or metadata
+_Processing Logic:_ Modular, allowing classification, topic modelling, enrichment, etc.
+_Architecture:_ As simple and maintainable as possible; focus on robustness over complexity
+
 
 🔄 What We're Working On Right Now (Updated: [Date])  
 This Month's Focus:  
@@ -61,7 +73,7 @@ You'll need access to:
 Essential Reading:  
 * ⛑️ Context about 510 - Please check the [website](https://510.global/) and get familiar with what 510 does as part of the Red Cross Red Crescent Movement  
 * 📋 Qualitative Feedback Analysis background information - Please check this [Wikipage]  
-* 🛠️ Technical Setup Guide - Please check this [Wikipage]  
+* 🛠️ Technical Setup Guide - TBC  
 * 📊 Current Work Dashboard/Board - TBC  
 
 Reference Materials:  
